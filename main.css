@@ -1,0 +1,215 @@
+:root {
+  --main-color: #00a2ff;
+  --backgroundcolor: #ededed;
+  --spancolor: #05b94a;
+  --marginTop: 10px;
+  --mainPadding: 15px;
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #ddd;
+}
+
+.spalch-screen {
+  width: 100%;
+  position: fixed;
+  background-color: rgba(0, 162, 255, 0.6);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.spalch-screen select {
+  width: 200px;
+  height: 50px;
+  font-size: 20px;
+  text-align: center;
+}
+.spalch-screen .inputUserName {
+  width: 200px;
+  height: 50px;
+  font-size: 20px;
+  text-align: center;
+  border: none;
+  margin-bottom: var(--marginTop);
+}
+
+.name {
+  background-color: var(--main-color);
+  padding: var(--marginTop);
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  color: white;
+}
+.container {
+  width: 800px;
+  text-align: center;
+  margin: var(--marginTop) auto auto;
+}
+.container .user-name {
+  width: 100%;
+  margin-top: var(--marginTop);
+  padding: var(--mainPadding);
+  background-color: var(--backgroundcolor);
+  color: var(--spancolor);
+  font-size: 25px;
+}
+.container .setting-game {
+  background-color: var(--backgroundcolor);
+  padding: var(--mainPadding);
+  letter-spacing: 2px;
+}
+.container .setting-game span {
+  color: var(--spancolor);
+  font-weight: bold;
+}
+.container .target-word {
+  display: none;
+  margin-top: var(--marginTop);
+  padding: var(--marginTop);
+  font-size: 40px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  width: 100%;
+  color: var(--main-color);
+  background-color: var(--backgroundcolor);
+}
+.container .start-game {
+  display: block;
+  margin-top: var(--marginTop);
+  font-size: 25px;
+  border: none;
+  width: 100%;
+  background-color: var(--main-color);
+  padding: var(--mainPadding);
+  cursor: pointer;
+  color: white;
+}
+.container .New-game {
+  display: none;
+  margin-top: var(--marginTop);
+  font-size: 25px;
+  border: none;
+  width: 100%;
+  background-color: var(--main-color);
+  padding: var(--mainPadding);
+  cursor: pointer;
+  color: white;
+}
+.container .text-input {
+  text-align: center;
+  background-color: var(--backgroundcolor);
+  margin-top: var(--marginTop);
+  width: 100%;
+  border: none;
+  padding: var(--marginTop);
+  font-size: 25px;
+  font-weight: bold;
+  color: var(--main-color);
+}
+.container .text-input.end {
+  pointer-events: none;
+}
+.container .text-input:focus {
+  outline: 3px solid var(--main-color);
+}
+.container .words-Game {
+  width: 100%;
+  margin-top: var(--marginTop);
+  padding: var(--mainPadding);
+  display: flex;
+  flex-wrap: wrap;
+  background-color: var(--backgroundcolor);
+  justify-content: center;
+}
+.container .words-Game span {
+  background-color: var(--main-color);
+  color: white;
+  margin: 4px;
+  padding: var(--marginTop);
+  border-radius: 6px;
+}
+.container .info {
+  width: 100%;
+  margin-top: var(--marginTop);
+  font-size: 18px;
+  background-color: var(--backgroundcolor);
+  padding: var(--mainPadding);
+  display: flex;
+  justify-content: space-between;
+}
+.container .info span {
+  color: var(--spancolor);
+  font-weight: bold;
+}
+.container .finsh {
+  margin-top: 50px;
+  font-size: 30px;
+  font-weight: bold;
+  text-align: center;
+}
+.container .finsh.win {
+  color: var(--spancolor);
+}
+.container .finsh.lose {
+  color: red;
+}
+
+.container .old-result {
+  width: 100%;
+  margin-top: var(--marginTop);
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #ffffff, #eef6ff);
+  border: 1px solid rgba(0, 162, 255, 0.15);
+}
+.container .old-result:empty::before {
+  content: "No Previous Results";
+  font-size: 17px;
+  color: #9aa5b1;
+  padding: 10px;
+}
+.container .old-result div {
+  background: linear-gradient(135deg, var(--main-color), #0077cc);
+  color: white;
+  padding: 16px 20px;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 190px;
+  flex: 1;
+  box-shadow: 0 8px 24px rgba(0, 162, 255, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.container .old-result div:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(0, 162, 255, 0.35);
+}
+.container .old-result div h2 {
+  margin: 0;
+  font-size: 22px;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  padding-bottom: 8px;
+}
+.container .old-result div span {
+  font-size: 15px;
+  opacity: 0.9;
+  font-weight: bold;
+}
+.container .old-result div span:first-of-type {
+  color: #e6f6ff;
+}

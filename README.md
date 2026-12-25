@@ -6,6 +6,8 @@ A browser typing game against the clock: enter your name, pick a difficulty, and
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
+**Live demo:** https://alkeenani.github.io/Typing-Speed-Test-Game/
+
 ![Typing Speed Test Game start screen](docs/screenshot.svg)
 
 ## Features
